@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.pine.fuckboss"
+    android:versionCode="18"
+    android:versionName="2.4">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="io.github.bossdt.chatbatch.permission.MIGRATE_PINEBOSS" />
+    <queries>
+        <package android:name="com.hpbr.bosszhipin" />
+        <package android:name="io.github.bossdt.chatbatch" />
+    </queries>
+    <application android:allowBackup="false"
+        android:label="PineBoss"
+        android:usesCleartextTraffic="false"
+        android:hasCode="true">
+        <activity android:name="io.github.bossdt.chatbatch.AiSettings"
+            android:label="AI 坐席设置"
+            android:exported="true"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+        <provider android:name="io.github.bossdt.chatbatch.AiBridge"
+            android:authorities="com.pine.fuckboss.ai"
+            android:exported="true" />
+    </application>
+</manifest>

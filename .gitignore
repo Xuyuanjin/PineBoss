@@ -1,0 +1,8 @@
+/.build/
+/build/
+*.apk
+*.keystore
+*.jks
+.env
+local.properties
+/ai坐席自动聊天.txt
